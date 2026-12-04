@@ -1,0 +1,23 @@
+bacteria1.png
+bacteria2.png
+bacteria3.png
+bala_antibiotico.png
+bala_antimicotico.png
+bala_antiviral.png
+fondo.png
+hongo1.png
+hongo2.png
+hongo3.png
+libgdx.png
+tanque1.png
+tanque_derecha30.png
+tanque_derecha60.png
+tanque_derecha90.png
+tanque_izquierda30.png
+tanque_izquierda60.png
+tanque_izquierda90.png
+virus 1.png
+virus1.png
+virus2.png
+virus3.png
+virus4.png
